@@ -20,6 +20,7 @@ id :  user_id
 password :  パスワード
 ```
 
+シフトの出席
 - `POST     /auth/attendance`
 ```
 id :  shift_id
