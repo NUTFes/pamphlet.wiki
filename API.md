@@ -1,28 +1,35 @@
 # ヘルスチェック
-`GET      /healthz`
+
+- `GET      /healthz`
 
 # ユーザー関連
 ユーザー全体
-`GET      /user`
+
+- `GET      /user`
 
 ユーザーIDで取得
-`GET      /user/:id`
+
+- `GET      /user/:id`
 
 # ログインが必要なもの
 ログイン
-`POST     /auth`
+
+- `POST     /auth`
 ```
 id :  user_id
 password :  パスワード
 ```
 
-`POST     /auth/attendance`
+- `POST     /auth/attendance`
 ```
 id :  shift_id
 ```
 
 # シフト取得関連
 ユーザーのシフト
-`GET      /shift/:user_id`
-`GET      /shift/:user_id/:date`
-`GET      /shift/:user_id/:date/:weather`
+
+- `GET      /shift/:user_id`
+
+- `GET      /shift/:user_id/:date`
+
+- `GET      /shift/:user_id/:date/:weather`
